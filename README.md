@@ -1,6 +1,6 @@
 <div align="center">
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yashvskothari/yashvskothari/main/banner.mp4" width="100%" alt="banner"/>
+  <img src="https://raw.githubusercontent.com/yashvskothari/yashvskothari/main/banner(1).gif" width="100%" alt="banner"/>
 </div>
 </div>
 <br/>
