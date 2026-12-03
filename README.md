@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/yashvskothari/yashvskothari/main/banner.gif" width="100%" alt="banner"/>
 </div>
-
+</div>
 <br/>
 
 # Hi, I'm Yashvardhan Singh Kothari
@@ -105,7 +105,7 @@ I enjoy building modern web applications, AI-powered products, solving DSA probl
 | Project | Description |
 |----------|-------------|
 |  <a href = "https://fluxai-chat.vercel.app/"> **Flux AI** </a> | AI-powered chatbot with document upload, image understanding, streaming responses, authentication, and modern UI |
-|  <a href = "https://gig-verse-free.vercel.app/"> **GigVerse** | A student-focused platform for discovering and managing campus opportunities. |
+| <a href="https://gig-verse-free.vercel.app/">**GigVerse**</a> | A student-focused platform for discovering and managing campus opportunities. |
 |  <a href = "https://sudoku-yokozuna.vercel.app/"> **Sudoku Yokozuna** | A clean, interactive Sudoku game with multiple difficulty levels and smart gameplay features. |
 |  <a href = "https://eternal-bharat.vercel.app/"> **Eternal-Bharat** </a> | An educational website exploring the warriors, kingdoms, battles, and heritage of Bharat. |
 
@@ -124,12 +124,14 @@ I enjoy building modern web applications, AI-powered products, solving DSA probl
 </div>
 
 
-#  Activity Graph
+# Activity Graph
 
 <p align="center">
-
-![GitHub Activity Graph](https://github-readme-activity-graph-three-pi.vercel.app/graph?username=yashvskothari&theme=merko&hide_border=true)
-
+  <img
+    src="https://github-act-graph.rodriaum.com/graph?username=yashvskothari&theme=merko&hide_border=true"
+    width="95%"
+    alt="GitHub Activity Graph"
+  />
 </p>
 
 ---
@@ -185,9 +187,6 @@ I enjoy building modern web applications, AI-powered products, solving DSA probl
 
 ###  Thanks for visiting!
 
-If you enjoyed my projects,
-
-consider leaving a ⭐ on the repositories.
 
 Have a great day! 
 
