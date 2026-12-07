@@ -104,8 +104,9 @@ I enjoy building modern web applications, AI-powered products, solving DSA probl
 
 | Project | Description |
 |----------|-------------|
-|  <a href = "https://fluxai-chat.vercel.app/"> **Flux AI** </a> | AI-powered chatbot with document upload, image understanding, streaming responses, authentication, and modern UI |
 | <a href="https://gig-verse-free.vercel.app/">**GigVerse**</a> | A student-focused platform for discovering and managing campus opportunities. |
+| <a href="https://ats-lens-phi.vercel.app/">**ATS-Lens**</a> | ATS-Lens is an AI-powered resume analyzer that evaluates resumes against job descriptions.It identifies skill gaps, calculates ATS compatibility scores, and provides actionable recommendations to improve job alignment. |
+|  <a href = "https://fluxai-chat.vercel.app/"> **Flux AI** </a> | AI-powered chatbot with document upload, image understanding, streaming responses, authentication, and modern UI |
 |  <a href = "https://sudoku-yokozuna.vercel.app/"> **Sudoku Yokozuna** | A clean, interactive Sudoku game with multiple difficulty levels and smart gameplay features. |
 |  <a href = "https://eternal-bharat.vercel.app/"> **Eternal-Bharat** </a> | An educational website exploring the warriors, kingdoms, battles, and heritage of Bharat. |
 
