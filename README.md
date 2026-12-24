@@ -106,10 +106,14 @@ I enjoy building modern web applications, AI-powered products, solving DSA probl
 |----------|-------------|
 | <a href="https://gig-verse-free.vercel.app/">**GigVerse**</a> | A student-focused platform for discovering and managing campus opportunities. |
 | <a href="https://pulse-checkweb.vercel.app/">**PulseCheck**</a> | A free-tier-friendly website uptime and performance monitoring SaaS built with the MERN stack. |
+| <a href="https://studypilot-ai-helper.vercel.app/">**Study Pilot**</a> | AI-powered study app: organise subjects, notes and tasks, and get instant AI summaries and quizzes. Built with React, Node.js, MongoDB and Google Gemini. |
 | <a href="https://ats-lens-phi.vercel.app/">**ATS-Lens**</a> | ATS-Lens is an AI-powered resume analyzer that evaluates resumes against job descriptions.It identifies skill gaps, calculates ATS compatibility scores, and provides actionable recommendations to improve job alignment. |
 |  <a href = "https://fluxai-chat.vercel.app/"> **Flux AI** </a> | AI-powered chatbot with document upload, image understanding, streaming responses, authentication, and modern UI |
 |  <a href = "https://sudoku-yokozuna.vercel.app/"> **Sudoku Yokozuna** | A clean, interactive Sudoku game with multiple difficulty levels and smart gameplay features. |
 |  <a href = "https://eternal-bharat.vercel.app/"> **Eternal-Bharat** </a> | An educational website exploring the warriors, kingdoms, battles, and heritage of Bharat. |
+|  <a href = "https://portfolio-yashvardhan-kothari.vercel.app/"> **Personal Portfolio** </a> | A modern, responsive, and interactive personal portfolio showcasing my projects, skills, and experience in Full Stack Development, AI, DSA, and Power BI, featuring smooth animations, a downloadable resume, and an EmailJS-powered contact form. |
+|  <a href = "https://from-my-desk.vercel.app/"> **From My Desk** </a> | A minimalist personal blogging website for publishing essays, ideas, and reflections. Built with HTML, CSS, and JavaScript, featuring a modern editorial design and a read-only experience for visitors. |
+|  <a href = "https://the-unposted.vercel.app/"> **The unposted** </a> | A simple place to collect and share photographs without the noise of conventional social media.  |
 
 ---
 
